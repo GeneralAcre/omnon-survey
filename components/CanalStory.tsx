@@ -94,19 +94,19 @@ export function StoryIntro() {
     <section id="discover" className="scroll-mt-16 overflow-hidden py-20 sm:py-28">
       <div className={cn(wrap, "grid gap-12 lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)] lg:items-center lg:gap-16")}>
         <div>
-          <h2 className="font-display text-4xl leading-[1.05] sm:text-6xl">
+          <h2 className="font-display text-4xl leading-[1.05] text-balance sm:text-6xl">
             {L({ en: "Take the long way round", th: "ล่องตามทางอ้อม" })}
           </h2>
           <div className="mt-6 space-y-4 text-[15px] leading-relaxed text-foreground/85 sm:text-base">
             <p>
               {L({
-                en: "For centuries, ships bound for Ayutthaya followed this slow loop of the Chao Phraya. In 1636 King Prasat Thong had a shortcut dug across its neck; the current took the new channel, and the bend was left behind as Khlong Om Non, the “roundabout canal of Nonthaburi.”",
+                en: "For hundreds of years, boats heading to Ayutthaya had to follow this long bend of the Chao Phraya. In 1636 King Prasat Thong had a shortcut dug across its neck. The river moved over to the new channel, and the old bend was left behind as Khlong Om Non, the “roundabout canal of Nonthaburi.”",
                 th: "หลายศตวรรษก่อน เรือที่มุ่งสู่กรุงศรีอยุธยาต้องล่องอ้อมคุ้งน้ำเจ้าพระยาอันคดเคี้ยวนี้ ใน พ.ศ. 2179 สมเด็จพระเจ้าปราสาททองโปรดให้ขุดคลองลัดตัดคอคุ้ง กระแสน้ำจึงเปลี่ยนไปใช้ทางใหม่ ทิ้งคุ้งเดิมไว้เป็นคลองอ้อมนนท์",
               })}
             </p>
             <p>
               {L({
-                en: "What the river left is a quiet world on the edge of Bangkok: temple piers, orchards, wooden houses on stilts and a way of life that still follows the water. Today it is under pressure from new roads, housing estates and floods.",
+                en: "What the river left behind is a quiet place on the edge of Bangkok. Temple piers, fruit orchards, wooden houses up on stilts, and a life that still runs on the water. These days it is being squeezed by new roads, housing estates and floods.",
                 th: "สิ่งที่แม่น้ำทิ้งไว้คือโลกอันเงียบสงบริมขอบกรุงเทพฯ ท่าน้ำวัด สวนผลไม้ เรือนไม้ใต้ถุนสูง และวิถีชีวิตที่ยังผูกพันกับสายน้ำ ซึ่งวันนี้กำลังถูกกดดันจากถนนใหม่ หมู่บ้านจัดสรร และน้ำท่วม",
               })}
             </p>
@@ -127,7 +127,7 @@ const WAVE = `M0 20${Array.from({ length: 8 }, (_, i) => ` Q${i * 300 + 75} 4 ${
 export function ThenPhotos() {
   const { L } = useT();  return (
     <section className="relative overflow-hidden bg-foreground pt-20 pb-28 text-background sm:pt-28 sm:pb-36">
-      <div className={cn(wrap, "grid gap-3 md:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] md:items-end")}>
+      <div className={cn(wrap, "grid gap-3 md:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] md:items-start")}>
         <figure>
           <div className="relative aspect-[923/590] overflow-hidden rounded-3xl bg-background/10">
             <Image src={boats} alt={L({ en: "Passenger boats on Khlong Om Non, archival photograph", th: "เรือโดยสารในคลองอ้อมนนท์ ภาพถ่ายในอดีต" })} fill sizes="(min-width: 768px) 58vw, 100vw" placeholder="blur" className="object-cover" />

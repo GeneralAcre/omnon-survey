@@ -68,11 +68,11 @@ export default function Landing() {
           <div className="lg:flex lg:items-end lg:justify-between lg:gap-8">
             <div>
               <h1 className="font-display text-6xl leading-[0.95] sm:text-8xl lg:text-[9rem]">
-                Fluid Heritage
+                Survey Platform
               </h1>
-              <p className="mt-4 max-w-xl text-[15px] leading-relaxed text-background/85 sm:text-lg">
+              <p className="mt-4 max-w-xl text-[15px] leading-relaxed text-background/85 sm:text-lg lg:max-w-none">
                 {L({
-                  en: "A field survey of the houses along Khlong Om Non, and how they live with the water.",
+                  en: "A field survey of the homes along Khlong Om Non and the lives shaped by its water",
                   th: "การสำรวจภาคสนามบ้านเรือนริมคลองอ้อมนนท์ และวิถีการอยู่ร่วมกับสายน้ำ",
                 })}
               </p>
@@ -99,7 +99,7 @@ export default function Landing() {
           </p>
           <div>
             <h2 className="font-display text-4xl leading-[1.05] sm:text-5xl">{L({ en: "A river that became a canal", th: "แม่น้ำที่กลายเป็นคลอง" })}</h2>
-            <p className="mt-4 max-w-xl text-[15px] leading-relaxed text-muted-foreground sm:text-lg">
+            <p className="mt-4 max-w-2xl text-[15px] leading-relaxed text-muted-foreground sm:text-lg">
               {L({
                 en: "In 1636 a shortcut was dug across the river's bend. The current took the new channel, and the old loop was left behind as Khlong Om Non.",
                 th: "ในปี พ.ศ. 2179 มีการขุดคลองลัดตัดคุ้งแม่น้ำ กระแสน้ำเปลี่ยนไปไหลทางใหม่ ทางน้ำเดิมจึงกลายเป็นคลองอ้อมนนท์",
